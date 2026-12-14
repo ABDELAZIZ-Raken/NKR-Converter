@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+cles_spotify.py
+
+# PyInstaller (le .exe va dans les Releases)
+build/
+dist/
+*.exe
+
+# Fichiers téléchargés / tests
+*.mp3
+*.mp4
+*.webm
+*.m4a
+
+# IDE
+.vscode/
