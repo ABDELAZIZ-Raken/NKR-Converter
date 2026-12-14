@@ -18,7 +18,10 @@
 
 ## Aperçu
 
-![Capture d'écran de NKR Converter](docs/screenshot.png)
+<p align="center">
+  <img src="docs/screenshot.png" alt="Onglet YouTube" width="49%">
+  <img src="docs/screenshot-spotify.png" alt="Onglet Spotify" width="49%">
+</p>
 
 ## Fonctionnalités
 
